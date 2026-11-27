@@ -1,0 +1,4 @@
+# 선택 기능(용량 큼): WhisperX 문자 정렬, Demucs 보컬 분리, EXE 패키징
+whisperx>=3.3.1
+demucs>=4.0.1
+pyinstaller>=6.10

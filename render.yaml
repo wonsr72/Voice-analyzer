@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: voice-pronunciation-analyzer
+    runtime: docker
+    plan: standard
+    healthCheckPath: /api/health
+    disk:
+      name: vpa-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: WHISPER_MODEL
+        value: base
+      - key: WHISPER_DEVICE
+        value: cpu
+      - key: WHISPER_COMPUTE_TYPE
+        value: int8
+      - key: MAX_UPLOAD_MB
+        value: "100"
+      - key: VPA_DATA_DIR
+        value: /data
+      - key: ACCESS_TOKEN
+        generateValue: true

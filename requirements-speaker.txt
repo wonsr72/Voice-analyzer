@@ -1,0 +1,3 @@
+# Optional voiceprint / speaker-verification feature. Heavy CPU dependency.
+speechbrain>=1.0.0,<2
+# SpeechBrain installs PyTorch/torchaudio dependencies; choose CPU/GPU wheels appropriate to the target machine.

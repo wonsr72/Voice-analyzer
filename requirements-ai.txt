@@ -1,0 +1,4 @@
+# AI 음소 분석 엔진 (선택 설치, 용량 큼: 약 0.3~2GB + 첫 실행 시 모델 약 1GB)
+# PyTorch 는 setup_env.py --with-ai 가 CPU 전용 휠을 먼저 시도합니다(NVIDIA GPU 가 있으면 PyTorch 공식 안내의 CUDA 휠을 직접 설치).
+torch>=2.2
+transformers>=4.40

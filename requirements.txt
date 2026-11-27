@@ -1,0 +1,16 @@
+# 필수 패키지 (Python 3.10 ~ 3.13, Windows/macOS/Linux)
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9
+faster-whisper>=1.1.0
+librosa>=0.10.2,<0.12
+# Python 3.13 용 휠은 numpy 2.1 이상부터 제공되므로 버전별로 나눕니다.
+numpy>=1.26,<2; python_version < "3.13"
+numpy>=2.1; python_version >= "3.13"
+soundfile>=0.12
+noisereduce>=3.0,<4
+cryptography>=42
+# 시스템에 FFmpeg 를 설치하지 않아도 되도록 실행 파일을 pip 로 함께 제공
+imageio-ffmpeg>=0.5
+# 휴대폰 접속용 QR 코드 출력(없어도 동작)
+qrcode>=7.4
