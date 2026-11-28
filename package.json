@@ -1,0 +1,14 @@
+{
+  "name": "vpa-web",
+  "version": "1.4.1",
+  "private": true,
+  "type": "module",
+  "description": "발음·음높이 분석 웹앱(오프라인 PWA)",
+  "scripts": {
+    "test": "node tests/parity.test.mjs && node tests/pitch.test.mjs && node tests/sync.test.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0"
+  }
+}

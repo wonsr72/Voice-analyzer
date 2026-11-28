@@ -1,0 +1,1 @@
+{"model_type": "bert", "hidden_size": 4, "architectures": ["BertModel"], "num_hidden_layers": 1, "num_attention_heads": 1, "vocab_size": 10, "intermediate_size": 4}
